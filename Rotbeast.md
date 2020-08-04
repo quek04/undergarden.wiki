@@ -2,8 +2,6 @@ The Rotbeast is a powerful hostile mob, with high health, damage, and slow speed
 
 Like all Rotspawn, the Rotbeast runs from placed Shard Torches.
 
-![Rotbeast Image](https://i.imgur.com/TguYZ4o.png)
-
 **Health:** 80
 
 **Armor:** 3
@@ -11,3 +9,5 @@ Like all Rotspawn, the Rotbeast runs from placed Shard Torches.
 **Attack Damage:** 10
 
 **Knockback Resistance:** 50%
+
+![Rotbeast Image](https://i.imgur.com/TguYZ4o.png)
