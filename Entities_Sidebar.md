@@ -5,3 +5,8 @@ The Undergarden adds a variety of entities to the game, all a variety of hostile
 * [Rotling](https://github.com/quek04/The-Undergarden/wiki/Rotling)
 * [Rotwalker](https://github.com/quek04/The-Undergarden/wiki/Rotwalker)
 * [Rotbeast](https://github.com/quek04/The-Undergarden/wiki/Rotbeast)
+
+# Neutrals
+
+
+# Passives
