@@ -8,6 +8,7 @@ The Undergarden adds a variety of entities to the game, all a variety of hostile
 * [Rotbeast](https://github.com/quek04/The-Undergarden/wiki/Rotbeast)
 
 # Neutrals
+* [Brute](https://github.com/quek04/The-Undergarden/wiki/Brute)
 
 # Passives
 * [Dweller](https://github.com/quek04/The-Undergarden/wiki/Dweller)
