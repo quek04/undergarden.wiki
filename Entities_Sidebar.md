@@ -9,5 +9,5 @@ The Undergarden adds a variety of entities to the game, all a variety of hostile
 
 # Neutrals
 
-
 # Passives
+* [Dweller](https://github.com/quek04/The-Undergarden/wiki/Dweller)
